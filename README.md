@@ -2,9 +2,9 @@
 
 An aspiring **Full-Stack Developer** balancing school laboratory assignments, personal side-projects, and late-night coding sessions.
 
-* 💻 **What I do:** I build complete web applications from backend to frontend (or at least I try until CSS decides to ruin my day).
-* 🛠️ **Side Projects:** I always have a couple of hidden repositories or a management app (like a certain pizza place ordering system...) open on my desktop.
-* 🤖 **AI-Powered:** Sviluppo in a "co-working" setup with **Gemini**, my personal assistant/copilot/tech therapist who fixes my typos and tolerates my database rants.
+* 💻 **What I do:** I build complete web applications from backend to frontend (or at least I try until something decides to ruin my day and i raig quit).
+* 🛠️ **Side Projects:** I always have a couple of random progects or vs code on my desktop at any time.
+* 🤖 **AI-Powered:** I develop in a "co-working" setup with **Gemini**, my personal assistant/copilot/tech therapist who fixes my typos and tolerates my database rants.
 
 ---
 
@@ -25,14 +25,12 @@ An aspiring **Full-Stack Developer** balancing school laboratory assignments, pe
 
 Tracking contributions, coffee consumption, and hours spent debugging.
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=IL_TUO_USERNAME&theme=tokyonight" alt="GitHub Streak" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=IL_TUO_USERNAME&layout=compact&theme=tokyonight" alt="Top Langs" width="48%" />
-</p>
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=IL_TUO_USERNAME&theme=tokyonight&hide_border=true)
+
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=IL_TUO_USERNAME&layout=compact&theme=tokyonight&hide_border=true)
 
 ---
 
 ## ⚡ Random Facts 
-* 🏍️ When I'm not fighting PostgreSQL, you can probably find me out riding, burning fuel, or doing some motorcycle maintenance.
-* 🦾 I strongly believe that clean code requires the same discipline as a heavy calisthenics session (both hurt, but they are worth it).
-* 🍱 Powered by late-night coding playlists, anime/manga catch-ups during breaks, and sheer determination.
+* 🍱 Powered by late-night coding playlists, anime/manga catch-ups during breaks, mental breakdowns & energy drinks.
+  
