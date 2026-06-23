@@ -25,9 +25,9 @@ An aspiring **Full-Stack Developer** balancing school laboratory assignments, pe
 
 Tracking contributions, coffee consumption, and hours spent debugging.
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=IL_TUO_USERNAME&theme=tokyonight&hide_border=true)
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=minutzb&theme=tokyonight&hide_border=true)
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=IL_TUO_USERNAME&layout=compact&theme=tokyonight&hide_border=true)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=minutzb&layout=compact&theme=tokyonight&hide_border=true)
 
 ---
 
