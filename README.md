@@ -1,4 +1,4 @@
-# 🚀 Hey there, I'm minutz! 👋
+# I'm Minutz
 
 An aspiring **Full-Stack Developer** balancing school laboratory assignments, personal side-projects, and late-night coding sessions.
 
@@ -8,7 +8,7 @@ An aspiring **Full-Stack Developer** balancing school laboratory assignments, pe
 
 ---
 
-## 🛠️ Tech Stack & Skills
+## 🛠️ Programming Languages
 
 ### 🧠 Languages & Logic
 <img src="https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white" /> <img src="https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white" /> <img src="https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white" /> <img src="https://img.shields.io/badge/python-%233776AB.svg?style=for-the-badge&logo=python&logoColor=white" />
