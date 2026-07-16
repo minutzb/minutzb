@@ -26,7 +26,7 @@ An aspiring **Full-Stack Developer** balancing 4th-year high school laboratory a
   
   <!-- Modern Animated Skill Icons -->
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=c,cpp,java,python,js,nodejs,react,postgres,prisma,html,css,arduino&theme=dark&perline=6" />
+    <img src="https://skillicons.dev/icons?i=c,cpp,java,python,js,nodejs,react,postgres,prisma,html,css" />
   </a>
 </div>
 
