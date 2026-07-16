@@ -39,19 +39,17 @@ An aspiring **Full-Stack Developer** balancing 4th-year high school laboratory a
 *Tracking contributions, coffee consumption, and hours spent debugging.*
 
 <div align="center">
-  <!-- Stacked stats for perfect mobile visibility -->
-  <img src="https://github-readme-stats.vercel.app/api?username=Minutzb&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" />
+  <!-- Stacked stats con cache forzata per evitare il Rate Limit -->
+  <img src="https://github-readme-stats.vercel.app/api?username=minutzb&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&cache_seconds=86400" alt="GitHub Stats" />
   
   <br/><br/>
   
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Minutzb&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=minutzb&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
   
   <br/><br/>
   
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Minutzb&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=minutzb&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=86400" alt="Top Languages" />
 </div>
-
-<br/>
 
 ### ⚡ Random Facts 
 
